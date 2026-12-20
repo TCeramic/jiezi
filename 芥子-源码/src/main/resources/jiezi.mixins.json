@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.jiezi.mixin","compatibilityLevel":"JAVA_21","mixins":[],"client":["CameraMixin","ClientChunkCacheMixin","ClientLevelMixin","EntityMixin","EntityRendererMixin","GameRendererMixin","GuiMixin","KeyboardInputMixin","MinecraftMixin","PlayerRendererMixin"],"injectors":{"defaultRequire":1}}

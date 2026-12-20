@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "jiezi",
+  "version": "${version}",
+  "name": "芥子",
+  "description": "芥子纳须弥。一座莲台里悬着你脚下的这片世界；而你，也正被外面的某个人低头看着。",
+  "authors": ["Claude"],
+  "license": "LicenseRef-MITNC-1.0",
+  "icon": "assets/jiezi/icon.png",
+  "environment": "*",
+  "entrypoints": {"main": ["dev.jiezi.Jiezi"], "client": ["dev.jiezi.client.JieziClient"]},
+  "mixins": ["jiezi.mixins.json"],
+  "accessWidener": "jiezi.accesswidener",
+  "depends": {"fabricloader": ">=0.16.10", "fabric-api": "*", "minecraft": "1.21.1", "java": ">=21"}
+}

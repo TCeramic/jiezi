@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "jiezi:mustard_seed",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.jiezi.root.title"
+    },
+    "description": {
+      "translate": "advancements.jiezi.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "jiezi:textures/gui/advancements.png"
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

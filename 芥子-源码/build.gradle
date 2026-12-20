@@ -1,0 +1,17 @@
+plugins { id 'fabric-loom' version '1.8.13' }
+version = '1.0.0'; group = 'dev.jiezi'
+base { archivesName = 'jiezi-mc1.21.1-fabric' }
+java { toolchain { languageVersion = JavaLanguageVersion.of(21) } }
+sourceSets { auto { compileClasspath += main.compileClasspath + main.output; runtimeClasspath += main.runtimeClasspath + main.output } }
+loom { accessWidenerPath = file('src/main/resources/jiezi.accesswidener')
+  mods { jiezi { sourceSet sourceSets.main }; jiezi_auto { sourceSet sourceSets.auto } }
+  runs { client { source sourceSets.auto; vmArg '-Xmx4G'; programArgs '--username', 'Dev', '--width', '1600', '--height', '900'; if (project.hasProperty('auto')) vmArg "-Djiezi.auto=${project.property('auto')}"; runDir 'run' } 
+         server { runDir 'runsrv' } } }
+dependencies {
+  minecraft 'com.mojang:minecraft:1.21.1'
+  mappings loom.officialMojangMappings()
+  modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+  include(modImplementation('net.fabricmc.fabric-api:fabric-api:0.116.19+1.21.1'))
+}
+processResources { inputs.property 'version', project.version; filesMatching('fabric.mod.json') { expand 'version': project.version } }
+tasks.withType(JavaCompile).configureEach { it.options.release = 21; it.options.encoding = 'UTF-8' }

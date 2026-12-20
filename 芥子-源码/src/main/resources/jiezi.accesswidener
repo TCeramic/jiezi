@@ -1,0 +1,9 @@
+accessWidener v2 named
+accessible field net/minecraft/client/renderer/ShaderInstance lastProgramId I
+accessible field net/minecraft/client/renderer/EffectInstance lastProgramId I
+accessible field net/minecraft/world/entity/WalkAnimationState speed F
+accessible field net/minecraft/world/entity/WalkAnimationState speedOld F
+accessible field net/minecraft/world/entity/WalkAnimationState position F
+accessible method net/minecraft/client/Camera setPosition (DDD)V
+accessible method net/minecraft/client/Camera setRotation (FF)V
+accessible field net/minecraft/client/Camera detached Z

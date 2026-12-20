@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"jiezi_auto","version":"1","environment":"client","entrypoints":{"client":["dev.jiezi.auto.Auto"]},"depends":{"jiezi":"*"}}

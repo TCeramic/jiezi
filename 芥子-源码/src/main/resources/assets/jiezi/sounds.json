@@ -1,0 +1,212 @@
+{
+  "seed_drift": {
+    "subtitle": "subtitles.jiezi.seed_drift",
+    "sounds": [
+      {
+        "name": "jiezi:seed_drift",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "seed_land": {
+    "subtitle": "subtitles.jiezi.seed_land",
+    "sounds": [
+      {
+        "name": "jiezi:seed_land",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "grow": {
+    "subtitle": "subtitles.jiezi.grow",
+    "sounds": [
+      {
+        "name": "jiezi:grow",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "bloom": {
+    "subtitle": "subtitles.jiezi.bloom",
+    "sounds": [
+      {
+        "name": "jiezi:bloom",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "fold": {
+    "subtitle": "subtitles.jiezi.fold",
+    "sounds": [
+      {
+        "name": "jiezi:fold",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "lotus_loop": {
+    "subtitle": "subtitles.jiezi.lotus_loop",
+    "sounds": [
+      {
+        "name": "jiezi:lotus_loop",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "mini_air": {
+    "subtitle": "subtitles.jiezi.mini_air",
+    "sounds": [
+      {
+        "name": "jiezi:mini_air",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "behind_you": {
+    "subtitle": "subtitles.jiezi.behind_you",
+    "sounds": [
+      {
+        "name": "jiezi:behind_you",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "giant_step": {
+    "subtitle": "subtitles.jiezi.giant_step",
+    "sounds": [
+      {
+        "name": "jiezi:giant_step",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "giant_air": {
+    "subtitle": "subtitles.jiezi.giant_air",
+    "sounds": [
+      {
+        "name": "jiezi:giant_air",
+        "stream": true,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "finger_fall": {
+    "subtitle": "subtitles.jiezi.finger_fall",
+    "sounds": [
+      {
+        "name": "jiezi:finger_fall",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "finger_impact": {
+    "subtitle": "subtitles.jiezi.finger_impact",
+    "sounds": [
+      {
+        "name": "jiezi:finger_impact",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "finger_tap": {
+    "subtitle": "subtitles.jiezi.finger_tap",
+    "sounds": [
+      {
+        "name": "jiezi:finger_tap",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "pinch": {
+    "subtitle": "subtitles.jiezi.pinch",
+    "sounds": [
+      {
+        "name": "jiezi:pinch",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "release": {
+    "subtitle": "subtitles.jiezi.release",
+    "sounds": [
+      {
+        "name": "jiezi:release",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "pour": {
+    "subtitle": "subtitles.jiezi.pour",
+    "sounds": [
+      {
+        "name": "jiezi:pour",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "colossus_fall": {
+    "subtitle": "subtitles.jiezi.colossus_fall",
+    "sounds": [
+      {
+        "name": "jiezi:colossus_fall",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "colossus_land": {
+    "subtitle": "subtitles.jiezi.colossus_land",
+    "sounds": [
+      {
+        "name": "jiezi:colossus_land",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "travel_in": {
+    "subtitle": "subtitles.jiezi.travel_in",
+    "sounds": [
+      {
+        "name": "jiezi:travel_in",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "travel_out": {
+    "subtitle": "subtitles.jiezi.travel_out",
+    "sounds": [
+      {
+        "name": "jiezi:travel_out",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "thread": {
+    "subtitle": "subtitles.jiezi.thread",
+    "sounds": [
+      {
+        "name": "jiezi:thread",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}
